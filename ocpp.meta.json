@@ -1,0 +1,1676 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "وكب_ف_21_استدعاء_AFRR_سيجنال",
+   "path": "ocpp.v21.call.AFRRSignal"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_أغلق_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call.ClosePeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_احذف_سيرتيفيكات",
+   "path": "ocpp.v21.call.DeleteCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ادجوست_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call.AdjustPeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_افتح_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call.OpenPeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_امسح_DER_كونترول",
+   "path": "ocpp.v21.call.ClearDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_امسح_تاريفس",
+   "path": "ocpp.v21.call.ClearTariffs"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_امسح_تشارجينج_بروفيل",
+   "path": "ocpp.v21.call.ClearChargingProfile"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_امسح_ديسبلي_ميساج",
+   "path": "ocpp.v21.call.ClearDisplayMessage"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_امسح_ذاكرة_مؤقتة",
+   "path": "ocpp.v21.call.ClearCache"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_امسح_فاريابل_مونيتورينج",
+   "path": "ocpp.v21.call.ClearVariableMonitoring"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_اوثوريز",
+   "path": "ocpp.v21.call.Authorize"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_باتيري_سواب",
+   "path": "ocpp.v21.call.BatterySwap"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_بوبليش_فيرموار",
+   "path": "ocpp.v21.call.PublishFirmware"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_بوبليش_فيرموار_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call.PublishFirmwareStatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_بوت_نوتيفيكاتيون",
+   "path": "ocpp.v21.call.BootNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_بول_ديناميك_ستشيدول_حدّث",
+   "path": "ocpp.v21.call.PullDynamicScheduleUpdate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_بيانات_ترانسفير",
+   "path": "ocpp.v21.call.DataTransfer"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ترانساكتيون_يفينت",
+   "path": "ocpp.v21.call.TransactionEvent"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_تريجير_ميساج",
+   "path": "ocpp.v21.call.TriggerMessage"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_تشانج_افيلابيليتي",
+   "path": "ocpp.v21.call.ChangeAvailability"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_تشانج_ترانساكتيون_تاريف",
+   "path": "ocpp.v21.call.ChangeTransactionTariff"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_15118_EV_سيرتيفيكات",
+   "path": "ocpp.v21.call.Get15118EVCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_DER_كونترول",
+   "path": "ocpp.v21.call.GetDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_أساس_ريبورت",
+   "path": "ocpp.v21.call.GetBaseReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call.GetPeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_تاريفس",
+   "path": "ocpp.v21.call.GetTariffs"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_ترانساكتيون_ستاتوس",
+   "path": "ocpp.v21.call.GetTransactionStatus"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_تشارجينج_بروفيليس",
+   "path": "ocpp.v21.call.GetChargingProfiles"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_ديسبلي_ميساجيس",
+   "path": "ocpp.v21.call.GetDisplayMessages"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_ريبورت",
+   "path": "ocpp.v21.call.GetReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_سجل",
+   "path": "ocpp.v21.call.GetLog"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_سيرتيفيكات_ستاتوس",
+   "path": "ocpp.v21.call.GetCertificateStatus"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_سيرتيفيكات_سلسلة_ستاتوس",
+   "path": "ocpp.v21.call.GetCertificateChainStatus"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_فاريابليس",
+   "path": "ocpp.v21.call.GetVariables"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_كومبوسيت_ستشيدول",
+   "path": "ocpp.v21.call.GetCompositeSchedule"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_لوكال_قائمة_فيرسيون",
+   "path": "ocpp.v21.call.GetLocalListVersion"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_مونيتورينج_ريبورت",
+   "path": "ocpp.v21.call.GetMonitoringReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_جلب_ينستاليد_سيرتيفيكات_يدس",
+   "path": "ocpp.v21.call.GetInstalledCertificateIds"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_حدّث_ديناميك_ستشيدول",
+   "path": "ocpp.v21.call.UpdateDynamicSchedule"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_حدّث_فيرموار",
+   "path": "ocpp.v21.call.UpdateFirmware"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريبورت_DER_كونترول",
+   "path": "ocpp.v21.call.ReportDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريبورت_تشارجينج_بروفيليس",
+   "path": "ocpp.v21.call.ReportChargingProfiles"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريسيت",
+   "path": "ocpp.v21.call.Reset"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريسيرف_نو",
+   "path": "ocpp.v21.call.ReserveNow"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريسيرفاتيون_ستاتوس_حدّث",
+   "path": "ocpp.v21.call.ReservationStatusUpdate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريكويست_إيقاف_ترانساكتيون",
+   "path": "ocpp.v21.call.RequestStopTransaction"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريكويست_باتيري_سواب",
+   "path": "ocpp.v21.call.RequestBatterySwap"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ريكويست_بدء_ترانساكتيون",
+   "path": "ocpp.v21.call.RequestStartTransaction"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call.StatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_سجل_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call.LogStatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_سيجن_سيرتيفيكات",
+   "path": "ocpp.v21.call.SignCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_سيرتيفيكات_سيجنيد",
+   "path": "ocpp.v21.call.CertificateSigned"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_سيكوريتي_يفينت_نوتيفيكاتيون",
+   "path": "ocpp.v21.call.SecurityEventNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_سيند_لوكال_قائمة",
+   "path": "ocpp.v21.call.SendLocalList"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_DER_كونترول",
+   "path": "ocpp.v21.call.SetDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_افتراضي_تاريف",
+   "path": "ocpp.v21.call.SetDefaultTariff"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_تشارجينج_بروفيل",
+   "path": "ocpp.v21.call.SetChargingProfile"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_ديسبلي_ميساج",
+   "path": "ocpp.v21.call.SetDisplayMessage"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_فاريابل_مونيتورينج",
+   "path": "ocpp.v21.call.SetVariableMonitoring"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_فاريابليس",
+   "path": "ocpp.v21.call.SetVariables"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_مونيتورينج_أساس",
+   "path": "ocpp.v21.call.SetMonitoringBase"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_مونيتورينج_ليفيل",
+   "path": "ocpp.v21.call.SetMonitoringLevel"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ضبط_نيتورك_بروفيل",
+   "path": "ocpp.v21.call.SetNetworkProfile"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_فات_رقم_فاليداتيون",
+   "path": "ocpp.v21.call.VatNumberValidation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_فيرموار_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call.FirmwareStatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_كانسيل_ريسيرفاتيون",
+   "path": "ocpp.v21.call.CancelReservation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_كليريد_تشارجينج_حد",
+   "path": "ocpp.v21.call.ClearedChargingLimit"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_كوست_وبداتيد",
+   "path": "ocpp.v21.call.CostUpdated"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_كوستومير_ينفورماتيون",
+   "path": "ocpp.v21.call.CustomerInformation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ميتير_قيم",
+   "path": "ocpp.v21.call.MeterValues"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_AFRR_سيجنال",
+   "path": "ocpp.v21.call_result.AFRRSignal"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_أغلق_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call_result.ClosePeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_احذف_سيرتيفيكات",
+   "path": "ocpp.v21.call_result.DeleteCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ادجوست_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call_result.AdjustPeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_افتح_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call_result.OpenPeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_امسح_DER_كونترول",
+   "path": "ocpp.v21.call_result.ClearDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_امسح_تاريفس",
+   "path": "ocpp.v21.call_result.ClearTariffs"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_امسح_تشارجينج_بروفيل",
+   "path": "ocpp.v21.call_result.ClearChargingProfile"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_امسح_ديسبلي_ميساج",
+   "path": "ocpp.v21.call_result.ClearDisplayMessage"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_امسح_ذاكرة_مؤقتة",
+   "path": "ocpp.v21.call_result.ClearCache"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_امسح_فاريابل_مونيتورينج",
+   "path": "ocpp.v21.call_result.ClearVariableMonitoring"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_اوثوريز",
+   "path": "ocpp.v21.call_result.Authorize"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_باتيري_سواب",
+   "path": "ocpp.v21.call_result.BatterySwap"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_بوبليش_فيرموار",
+   "path": "ocpp.v21.call_result.PublishFirmware"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_بوبليش_فيرموار_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call_result.PublishFirmwareStatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_بوت_نوتيفيكاتيون",
+   "path": "ocpp.v21.call_result.BootNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_بول_ديناميك_ستشيدول_حدّث",
+   "path": "ocpp.v21.call_result.PullDynamicScheduleUpdate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_بيانات_ترانسفير",
+   "path": "ocpp.v21.call_result.DataTransfer"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ترانساكتيون_يفينت",
+   "path": "ocpp.v21.call_result.TransactionEvent"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_تريجير_ميساج",
+   "path": "ocpp.v21.call_result.TriggerMessage"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_تشانج_افيلابيليتي",
+   "path": "ocpp.v21.call_result.ChangeAvailability"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_تشانج_ترانساكتيون_تاريف",
+   "path": "ocpp.v21.call_result.ChangeTransactionTariff"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_15118_EV_سيرتيفيكات",
+   "path": "ocpp.v21.call_result.Get15118EVCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_DER_كونترول",
+   "path": "ocpp.v21.call_result.GetDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_أساس_ريبورت",
+   "path": "ocpp.v21.call_result.GetBaseReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_بيريوديك_يفينت_تدفق",
+   "path": "ocpp.v21.call_result.GetPeriodicEventStream"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_تاريفس",
+   "path": "ocpp.v21.call_result.GetTariffs"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_ترانساكتيون_ستاتوس",
+   "path": "ocpp.v21.call_result.GetTransactionStatus"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_تشارجينج_بروفيليس",
+   "path": "ocpp.v21.call_result.GetChargingProfiles"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_ديسبلي_ميساجيس",
+   "path": "ocpp.v21.call_result.GetDisplayMessages"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_ريبورت",
+   "path": "ocpp.v21.call_result.GetReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_سجل",
+   "path": "ocpp.v21.call_result.GetLog"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_سيرتيفيكات_ستاتوس",
+   "path": "ocpp.v21.call_result.GetCertificateStatus"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_سيرتيفيكات_سلسلة_ستاتوس",
+   "path": "ocpp.v21.call_result.GetCertificateChainStatus"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_فاريابليس",
+   "path": "ocpp.v21.call_result.GetVariables"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_كومبوسيت_ستشيدول",
+   "path": "ocpp.v21.call_result.GetCompositeSchedule"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_لوكال_قائمة_فيرسيون",
+   "path": "ocpp.v21.call_result.GetLocalListVersion"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_مونيتورينج_ريبورت",
+   "path": "ocpp.v21.call_result.GetMonitoringReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_جلب_ينستاليد_سيرتيفيكات_يدس",
+   "path": "ocpp.v21.call_result.GetInstalledCertificateIds"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_حدّث_ديناميك_ستشيدول",
+   "path": "ocpp.v21.call_result.UpdateDynamicSchedule"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_حدّث_فيرموار",
+   "path": "ocpp.v21.call_result.UpdateFirmware"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريبورت_DER_كونترول",
+   "path": "ocpp.v21.call_result.ReportDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريبورت_تشارجينج_بروفيليس",
+   "path": "ocpp.v21.call_result.ReportChargingProfiles"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريسيت",
+   "path": "ocpp.v21.call_result.Reset"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريسيرف_نو",
+   "path": "ocpp.v21.call_result.ReserveNow"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريسيرفاتيون_ستاتوس_حدّث",
+   "path": "ocpp.v21.call_result.ReservationStatusUpdate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريكويست_إيقاف_ترانساكتيون",
+   "path": "ocpp.v21.call_result.RequestStopTransaction"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريكويست_باتيري_سواب",
+   "path": "ocpp.v21.call_result.RequestBatterySwap"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ريكويست_بدء_ترانساكتيون",
+   "path": "ocpp.v21.call_result.RequestStartTransaction"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call_result.StatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_سجل_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call_result.LogStatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_سيجن_سيرتيفيكات",
+   "path": "ocpp.v21.call_result.SignCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_سيرتيفيكات_سيجنيد",
+   "path": "ocpp.v21.call_result.CertificateSigned"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_سيكوريتي_يفينت_نوتيفيكاتيون",
+   "path": "ocpp.v21.call_result.SecurityEventNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_سيند_لوكال_قائمة",
+   "path": "ocpp.v21.call_result.SendLocalList"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_DER_كونترول",
+   "path": "ocpp.v21.call_result.SetDERControl"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_افتراضي_تاريف",
+   "path": "ocpp.v21.call_result.SetDefaultTariff"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_تشارجينج_بروفيل",
+   "path": "ocpp.v21.call_result.SetChargingProfile"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_ديسبلي_ميساج",
+   "path": "ocpp.v21.call_result.SetDisplayMessage"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_فاريابل_مونيتورينج",
+   "path": "ocpp.v21.call_result.SetVariableMonitoring"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_فاريابليس",
+   "path": "ocpp.v21.call_result.SetVariables"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_مونيتورينج_أساس",
+   "path": "ocpp.v21.call_result.SetMonitoringBase"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_مونيتورينج_ليفيل",
+   "path": "ocpp.v21.call_result.SetMonitoringLevel"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ضبط_نيتورك_بروفيل",
+   "path": "ocpp.v21.call_result.SetNetworkProfile"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_فات_رقم_فاليداتيون",
+   "path": "ocpp.v21.call_result.VatNumberValidation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_فيرموار_ستاتوس_نوتيفيكاتيون",
+   "path": "ocpp.v21.call_result.FirmwareStatusNotification"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_كانسيل_ريسيرفاتيون",
+   "path": "ocpp.v21.call_result.CancelReservation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_كليريد_تشارجينج_حد",
+   "path": "ocpp.v21.call_result.ClearedChargingLimit"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_كوست_وبداتيد",
+   "path": "ocpp.v21.call_result.CostUpdated"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_كوستومير_ينفورماتيون",
+   "path": "ocpp.v21.call_result.CustomerInformation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ميتير_قيم",
+   "path": "ocpp.v21.call_result.MeterValues"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_DER_الارم",
+   "path": "ocpp.v21.call_result.NotifyDERAlarm"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_DER_بدء_إيقاف",
+   "path": "ocpp.v21.call_result.NotifyDERStartStop"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_EV_تشارجينج_ستشيدول",
+   "path": "ocpp.v21.call_result.NotifyEVChargingSchedule"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_EV_تشارجينج_نيدس",
+   "path": "ocpp.v21.call_result.NotifyEVChargingNeeds"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_الويد_ينيرجي_ترانسفير",
+   "path": "ocpp.v21.call_result.NotifyAllowedEnergyTransfer"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_بريوريتي_تشارجينج",
+   "path": "ocpp.v21.call_result.NotifyPriorityCharging"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_تشارجينج_حد",
+   "path": "ocpp.v21.call_result.NotifyChargingLimit"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_ديسبلي_ميساجيس",
+   "path": "ocpp.v21.call_result.NotifyDisplayMessages"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_ريبورت",
+   "path": "ocpp.v21.call_result.NotifyReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_سيتليمينت",
+   "path": "ocpp.v21.call_result.NotifySettlement"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_كوستومير_ينفورماتيون",
+   "path": "ocpp.v21.call_result.NotifyCustomerInformation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_مونيتورينج_ريبورت",
+   "path": "ocpp.v21.call_result.NotifyMonitoringReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_ويب_بيمينت_ستارتيد",
+   "path": "ocpp.v21.call_result.NotifyWebPaymentStarted"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_نوتيفي_يفينت",
+   "path": "ocpp.v21.call_result.NotifyEvent"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_هيرتبيت",
+   "path": "ocpp.v21.call_result.Heartbeat"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_وس_بريوريتي_تشارجينج",
+   "path": "ocpp.v21.call_result.UsePriorityCharging"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ونبوبليش_فيرموار",
+   "path": "ocpp.v21.call_result.UnpublishFirmware"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ونلوك_كونيكتور",
+   "path": "ocpp.v21.call_result.UnlockConnector"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نتيجة_ينستال_سيرتيفيكات",
+   "path": "ocpp.v21.call_result.InstallCertificate"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_DER_الارم",
+   "path": "ocpp.v21.call.NotifyDERAlarm"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_DER_بدء_إيقاف",
+   "path": "ocpp.v21.call.NotifyDERStartStop"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_EV_تشارجينج_ستشيدول",
+   "path": "ocpp.v21.call.NotifyEVChargingSchedule"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_EV_تشارجينج_نيدس",
+   "path": "ocpp.v21.call.NotifyEVChargingNeeds"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_الويد_ينيرجي_ترانسفير",
+   "path": "ocpp.v21.call.NotifyAllowedEnergyTransfer"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_بريوريتي_تشارجينج",
+   "path": "ocpp.v21.call.NotifyPriorityCharging"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_تشارجينج_حد",
+   "path": "ocpp.v21.call.NotifyChargingLimit"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_ديسبلي_ميساجيس",
+   "path": "ocpp.v21.call.NotifyDisplayMessages"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_ريبورت",
+   "path": "ocpp.v21.call.NotifyReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_سيتليمينت",
+   "path": "ocpp.v21.call.NotifySettlement"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_كوستومير_ينفورماتيون",
+   "path": "ocpp.v21.call.NotifyCustomerInformation"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_مونيتورينج_ريبورت",
+   "path": "ocpp.v21.call.NotifyMonitoringReport"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_ويب_بيمينت_ستارتيد",
+   "path": "ocpp.v21.call.NotifyWebPaymentStarted"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_نوتيفي_يفينت",
+   "path": "ocpp.v21.call.NotifyEvent"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_هيرتبيت",
+   "path": "ocpp.v21.call.Heartbeat"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_وس_بريوريتي_تشارجينج",
+   "path": "ocpp.v21.call.UsePriorityCharging"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ونبوبليش_فيرموار",
+   "path": "ocpp.v21.call.UnpublishFirmware"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ونلوك_كونيكتور",
+   "path": "ocpp.v21.call.UnlockConnector"
+  },
+  {
+   "name": "وكب_ف_21_استدعاء_ينستال_سيرتيفيكات",
+   "path": "ocpp.v21.call.InstallCertificate"
+  },
+  {
+   "name": "وكب_ف_21_تشارج_بوينت",
+   "path": "ocpp.v21.ChargePoint"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_AC_تشارجينج_باراميتيرس_نوع",
+   "path": "ocpp.v21.datatypes.ACChargingParametersType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_APN_نوع",
+   "path": "ocpp.v21.datatypes.APNType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_DC_تشارجينج_باراميتيرس_نوع",
+   "path": "ocpp.v21.datatypes.DCChargingParametersType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_DER_تشارجينج_باراميتيرس_نوع",
+   "path": "ocpp.v21.datatypes.DERChargingParametersType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_DER_كورف_بوينتس_نوع",
+   "path": "ocpp.v21.datatypes.DERCurvePointsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_DER_كورف_جلب_نوع",
+   "path": "ocpp.v21.datatypes.DERCurveGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_DER_كورف_نوع",
+   "path": "ocpp.v21.datatypes.DERCurveType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EVSE_نوع",
+   "path": "ocpp.v21.datatypes.EVSEType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EV_ابسولوت_بريك_ستشيدول_نوع",
+   "path": "ocpp.v21.datatypes.EVAbsolutePriceScheduleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EV_ابسولوت_بريك_ستشيدول_ينتري_نوع",
+   "path": "ocpp.v21.datatypes.EVAbsolutePriceScheduleEntryType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EV_بريك_رول_نوع",
+   "path": "ocpp.v21.datatypes.EVPriceRuleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EV_بوير_ستشيدول_نوع",
+   "path": "ocpp.v21.datatypes.EVPowerScheduleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EV_بوير_ستشيدول_ينتري_نوع",
+   "path": "ocpp.v21.datatypes.EVPowerScheduleEntryType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_EV_ينيرجي_وفير_نوع",
+   "path": "ocpp.v21.datatypes.EVEnergyOfferType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_OCSP_ريكويست_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.OCSPRequestDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_VPN_نوع",
+   "path": "ocpp.v21.datatypes.VPNType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_V_2_X_تشارجينج_باراميتيرس_نوع",
+   "path": "ocpp.v21.datatypes.V2XChargingParametersType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_V_2_X_سيجنال_وات_بوينت_نوع",
+   "path": "ocpp.v21.datatypes.V2XSignalWattPointType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_V_2_X_فريق_وات_بوينت_نوع",
+   "path": "ocpp.v21.datatypes.V2XFreqWattPointType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_إجمالي_بريك_نوع",
+   "path": "ocpp.v21.datatypes.TotalPriceType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_إجمالي_كوست_نوع",
+   "path": "ocpp.v21.datatypes.TotalCostType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_إجمالي_وساج_نوع",
+   "path": "ocpp.v21.datatypes.TotalUsageType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ابسولوت_بريك_ستشيدول_نوع",
+   "path": "ocpp.v21.datatypes.AbsolutePriceScheduleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ادريس_نوع",
+   "path": "ocpp.v21.datatypes.AddressType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_اديتيونال_سيليكتيد_سيرفيسيس_نوع",
+   "path": "ocpp.v21.datatypes.AdditionalSelectedServicesType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_اديتيونال_معلومات_نوع",
+   "path": "ocpp.v21.datatypes.AdditionalInfoType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_امسح_تاريفس_نتيجة_نوع",
+   "path": "ocpp.v21.datatypes.ClearTariffsResultType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_امسح_تشارجينج_بروفيل_نوع",
+   "path": "ocpp.v21.datatypes.ClearChargingProfileType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_امسح_مونيتورينج_نتيجة_نوع",
+   "path": "ocpp.v21.datatypes.ClearMonitoringResultType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_اوثوريزاتيون_بيانات",
+   "path": "ocpp.v21.datatypes.AuthorizationData"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_باتيري_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.BatteryDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_بريك_رول_ستاك_نوع",
+   "path": "ocpp.v21.datatypes.PriceRuleStackType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_بريك_رول_نوع",
+   "path": "ocpp.v21.datatypes.PriceRuleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_بريك_ليفيل_ستشيدول_نوع",
+   "path": "ocpp.v21.datatypes.PriceLevelScheduleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_بريك_ليفيل_ستشيدول_ينتري_نوع",
+   "path": "ocpp.v21.datatypes.PriceLevelScheduleEntryType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_بريك_نوع",
+   "path": "ocpp.v21.datatypes.PriceType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_بيريوديك_يفينت_تدفق_بارامس_نوع",
+   "path": "ocpp.v21.datatypes.PeriodicEventStreamParamsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_اسيجنمينت_نوع",
+   "path": "ocpp.v21.datatypes.TariffAssignmentType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_ثابت_بريك_نوع",
+   "path": "ocpp.v21.datatypes.TariffFixedPriceType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_ثابت_نوع",
+   "path": "ocpp.v21.datatypes.TariffFixedType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_كونديتيونس_ثابت_نوع",
+   "path": "ocpp.v21.datatypes.TariffConditionsFixedType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_كونديتيونس_نوع",
+   "path": "ocpp.v21.datatypes.TariffConditionsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_نوع",
+   "path": "ocpp.v21.datatypes.TariffType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_وقت_بريك_نوع",
+   "path": "ocpp.v21.datatypes.TariffTimePriceType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_وقت_نوع",
+   "path": "ocpp.v21.datatypes.TariffTimeType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_ينيرجي_بريك_نوع",
+   "path": "ocpp.v21.datatypes.TariffEnergyPriceType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاريف_ينيرجي_نوع",
+   "path": "ocpp.v21.datatypes.TariffEnergyType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاكس_رول_نوع",
+   "path": "ocpp.v21.datatypes.TaxRuleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تاكس_معدل_نوع",
+   "path": "ocpp.v21.datatypes.TaxRateType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ترانساكتيون_حد_نوع",
+   "path": "ocpp.v21.datatypes.TransactionLimitType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ترانساكتيون_نوع",
+   "path": "ocpp.v21.datatypes.TransactionType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_بروفيل_كريتيريون_نوع",
+   "path": "ocpp.v21.datatypes.ChargingProfileCriterionType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_بروفيل_نوع",
+   "path": "ocpp.v21.datatypes.ChargingProfileType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_بيريود_نوع",
+   "path": "ocpp.v21.datatypes.ChargingPeriodType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_حد_نوع",
+   "path": "ocpp.v21.datatypes.ChargingLimitType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_ستاتيون_نوع",
+   "path": "ocpp.v21.datatypes.ChargingStationType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_ستشيدول_بيريود_نوع",
+   "path": "ocpp.v21.datatypes.ChargingSchedulePeriodType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_ستشيدول_حدّث_نوع",
+   "path": "ocpp.v21.datatypes.ChargingScheduleUpdateType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_ستشيدول_نوع",
+   "path": "ocpp.v21.datatypes.ChargingScheduleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_تشارجينج_نيدس_نوع",
+   "path": "ocpp.v21.datatypes.ChargingNeedsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ثابت_PF_جلب_نوع",
+   "path": "ocpp.v21.datatypes.FixedPFGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ثابت_PF_نوع",
+   "path": "ocpp.v21.datatypes.FixedPFType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ثابت_فار_جلب_نوع",
+   "path": "ocpp.v21.datatypes.FixedVarGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ثابت_فار_نوع",
+   "path": "ocpp.v21.datatypes.FixedVarType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_جرادينت_جلب_نوع",
+   "path": "ocpp.v21.datatypes.GradientGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_جرادينت_نوع",
+   "path": "ocpp.v21.datatypes.GradientType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_جلب_فاريابل_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.GetVariableDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_جلب_فاريابل_نتيجة_نوع",
+   "path": "ocpp.v21.datatypes.GetVariableResultType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_حد_أقصى_ديستشارج_جلب_نوع",
+   "path": "ocpp.v21.datatypes.LimitMaxDischargeGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_حد_أقصى_ديستشارج_نوع",
+   "path": "ocpp.v21.datatypes.LimitMaxDischargeType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_حد_عند_سو_C_نوع",
+   "path": "ocpp.v21.datatypes.LimitAtSoCType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_راتيونال_رقم_نوع",
+   "path": "ocpp.v21.datatypes.RationalNumberType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ريبورت_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.ReportDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ريكتيف_بوير_بارامس_نوع",
+   "path": "ocpp.v21.datatypes.ReactivePowerParamsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ريلاتيف_وقت_ينتيرفال_نوع",
+   "path": "ocpp.v21.datatypes.RelativeTimeIntervalType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ساليس_تاريف_نوع",
+   "path": "ocpp.v21.datatypes.SalesTariffType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ساليس_تاريف_ينتري_نوع",
+   "path": "ocpp.v21.datatypes.SalesTariffEntryType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سامبليد_قيمة_نوع",
+   "path": "ocpp.v21.datatypes.SampledValueType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ستاتوس_معلومات_نوع",
+   "path": "ocpp.v21.datatypes.StatusInfoType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سجل_باراميتيرس_نوع",
+   "path": "ocpp.v21.datatypes.LogParametersType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سيجنيد_ميتير_قيمة_نوع",
+   "path": "ocpp.v21.datatypes.SignedMeterValueType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سيرتيفيكات_ستاتوس_ريكويست_معلومات_نوع",
+   "path": "ocpp.v21.datatypes.CertificateStatusRequestInfoType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سيرتيفيكات_ستاتوس_نوع",
+   "path": "ocpp.v21.datatypes.CertificateStatusType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سيرتيفيكات_هاش_بيانات_سلسلة_نوع",
+   "path": "ocpp.v21.datatypes.CertificateHashDataChainType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_سيرتيفيكات_هاش_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.CertificateHashDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ضبط_فاريابل_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.SetVariableDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ضبط_فاريابل_نتيجة_نوع",
+   "path": "ocpp.v21.datatypes.SetVariableResultType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ضبط_مونيتورينج_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.SetMonitoringDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ضبط_مونيتورينج_نتيجة_نوع",
+   "path": "ocpp.v21.datatypes.SetMonitoringResultType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فاريابل_اتريبوت_نوع",
+   "path": "ocpp.v21.datatypes.VariableAttributeType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فاريابل_تشاراكتيريستيكس_نوع",
+   "path": "ocpp.v21.datatypes.VariableCharacteristicsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فاريابل_مونيتورينج_نوع",
+   "path": "ocpp.v21.datatypes.VariableMonitoringType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فاريابل_نوع",
+   "path": "ocpp.v21.datatypes.VariableType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فريق_دروب_جلب_نوع",
+   "path": "ocpp.v21.datatypes.FreqDroopGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فريق_دروب_نوع",
+   "path": "ocpp.v21.datatypes.FreqDroopType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فولتاج_بارامس_نوع",
+   "path": "ocpp.v21.datatypes.VoltageParamsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_فيرموار_نوع",
+   "path": "ocpp.v21.datatypes.FirmwareType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كوست_ديتيلس_نوع",
+   "path": "ocpp.v21.datatypes.CostDetailsType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كوست_ديمينسيون_نوع",
+   "path": "ocpp.v21.datatypes.CostDimensionType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كوست_نوع",
+   "path": "ocpp.v21.datatypes.CostType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كوستوم_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.CustomDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كومبوسيت_ستشيدول_نوع",
+   "path": "ocpp.v21.datatypes.CompositeScheduleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كومبونينت_فاريابل_نوع",
+   "path": "ocpp.v21.datatypes.ComponentVariableType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كومبونينت_نوع",
+   "path": "ocpp.v21.datatypes.ComponentType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كونستانت_تدفق_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.ConstantStreamDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_كونسومبتيون_كوست_نوع",
+   "path": "ocpp.v21.datatypes.ConsumptionCostType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_موديم_نوع",
+   "path": "ocpp.v21.datatypes.ModemType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_مونيتورينج_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.MonitoringDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ميتير_قيمة_نوع",
+   "path": "ocpp.v21.datatypes.MeterValueType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ميساج_كونتينت_نوع",
+   "path": "ocpp.v21.datatypes.MessageContentType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ميساج_معلومات_نوع",
+   "path": "ocpp.v21.datatypes.MessageInfoType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_نيتورك_كونيكتيون_بروفيل_نوع",
+   "path": "ocpp.v21.datatypes.NetworkConnectionProfileType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_هيستيريسيس_نوع",
+   "path": "ocpp.v21.datatypes.HysteresisType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_وفيرستي_رول_قائمة_نوع",
+   "path": "ocpp.v21.datatypes.OverstayRuleListType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_وفيرستي_رول_نوع",
+   "path": "ocpp.v21.datatypes.OverstayRuleType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ونيت_من_ميسور_نوع",
+   "path": "ocpp.v21.datatypes.UnitOfMeasureType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_يد_توكين_معلومات_نوع",
+   "path": "ocpp.v21.datatypes.IdTokenInfoType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_يد_توكين_نوع",
+   "path": "ocpp.v21.datatypes.IdTokenType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_يفينت_بيانات_نوع",
+   "path": "ocpp.v21.datatypes.EventDataType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ينتير_سيرفيك_جلب_نوع",
+   "path": "ocpp.v21.datatypes.EnterServiceGetType"
+  },
+  {
+   "name": "وكب_ف_21_داتاتيبيس_ينتير_سيرفيك_نوع",
+   "path": "ocpp.v21.datatypes.EnterServiceType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_APN_اوثينتيكاتيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.APNAuthenticationEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_DER_كونترول_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.DERControlStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_DER_كونترول_ينوم_نوع",
+   "path": "ocpp.v21.enums.DERControlEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_DER_ونيت_ينوم_نوع",
+   "path": "ocpp.v21.enums.DERUnitEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_OCPP_ترانسبورت_ينوم_نوع",
+   "path": "ocpp.v21.enums.OCPPTransportEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_OCPP_فيرسيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.OCPPVersionEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_OCPP_ينتيرفاك_ينوم_نوع",
+   "path": "ocpp.v21.enums.OCPPInterfaceEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_VPN_ينوم_نوع",
+   "path": "ocpp.v21.enums.VPNEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_اتريبوت_ينوم_نوع",
+   "path": "ocpp.v21.enums.AttributeEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_احذف_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.DeleteCertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_اكتيون",
+   "path": "ocpp.v21.enums.Action"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_امسح_تشارجينج_بروفيل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ClearChargingProfileStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_امسح_ذاكرة_مؤقتة_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ClearCacheStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_امسح_مونيتورينج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ClearMonitoringStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_امسح_ميساج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ClearMessageStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_اوثوريز_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.AuthorizeCertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_اوثوريزاتيون_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.AuthorizationStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_باتيري_سواب_يفينت_ينوم_نوع",
+   "path": "ocpp.v21.enums.BatterySwapEventEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بريكونديتيونينج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.PreconditioningStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بريوريتي_تشارجينج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.PriorityChargingStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بوبليش_فيرموار_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.PublishFirmwareStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بوت_ريسون_ينوم_نوع",
+   "path": "ocpp.v21.enums.BootReasonEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بوير_دورينج_سيساتيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.PowerDuringCessationEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بيانات_ترانسفير_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.DataTransferStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بيانات_ينوم_نوع",
+   "path": "ocpp.v21.enums.DataEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_بيمينت_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.PaymentStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تاريف_امسح_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.TariffClearStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تاريف_تشانج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.TariffChangeStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تاريف_جلب_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.TariffGetStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تاريف_ضبط_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.TariffSetStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تاريف_كوست_ينوم_نوع",
+   "path": "ocpp.v21.enums.TariffCostEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تاريف_كيند_ينوم_نوع",
+   "path": "ocpp.v21.enums.TariffKindEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ترانساكتيون_يفينت_ينوم_نوع",
+   "path": "ocpp.v21.enums.TransactionEventEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تريجير_ريسون_ينوم_نوع",
+   "path": "ocpp.v21.enums.TriggerReasonEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تريجير_ميساج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.TriggerMessageStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تشارجينج_بروفيل_بوربوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ChargingProfilePurposeEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تشارجينج_بروفيل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ChargingProfileStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تشارجينج_بروفيل_كيند_ينوم_نوع",
+   "path": "ocpp.v21.enums.ChargingProfileKindEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تشارجينج_حالة_ينوم_نوع",
+   "path": "ocpp.v21.enums.ChargingStateEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تشارجينج_معدل_ونيت_ينوم_نوع",
+   "path": "ocpp.v21.enums.ChargingRateUnitEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_تشانج_افيلابيليتي_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ChangeAvailabilityStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جريد_يفينت_فاولت_ينوم_نوع",
+   "path": "ocpp.v21.enums.GridEventFaultEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جلب_تشارجينج_بروفيل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GetChargingProfileStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جلب_ديسبلي_ميساجيس_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GetDisplayMessagesStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جلب_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GetCertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جلب_سيرتيفيكات_يد_وس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GetCertificateIdUseEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جلب_فاريابل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GetVariableStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جلب_ينستاليد_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GetInstalledCertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جينيريك_ديفيك_موديل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GenericDeviceModelStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_جينيريك_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.GenericStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_حدّث_فيرموار_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.UpdateFirmwareStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_حدّث_ينوم_نوع",
+   "path": "ocpp.v21.enums.UpdateEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ديسبلي_ميساج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.DisplayMessageStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريبورت_أساس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ReportBaseEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريجيستراتيون_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.RegistrationStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريدينج_كونتيكست_ينوم_نوع",
+   "path": "ocpp.v21.enums.ReadingContextEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريسون_ينوم_نوع",
+   "path": "ocpp.v21.enums.ReasonEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريسيت_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ResetStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريسيت_ينوم_نوع",
+   "path": "ocpp.v21.enums.ResetEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريسيرف_نو_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ReserveNowStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريسيرفاتيون_حدّث_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ReservationUpdateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريكورينسي_كيند_ينوم_نوع",
+   "path": "ocpp.v21.enums.RecurrencyKindEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ريكويست_بدء_إيقاف_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.RequestStartStopStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سجل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.LogStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سجل_ينوم_نوع",
+   "path": "ocpp.v21.enums.LogEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سيرتيفيكات_اكتيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.CertificateActionEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سيرتيفيكات_ستاتوس_ساورك_ينوم_نوع",
+   "path": "ocpp.v21.enums.CertificateStatusSourceEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.CertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سيرتيفيكات_سيجنيد_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.CertificateSignedStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سيرتيفيكات_سيجنينج_وس_ينوم_نوع",
+   "path": "ocpp.v21.enums.CertificateSigningUseEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_سيند_لوكال_قائمة_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.SendLocalListStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ضبط_فاريابل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.SetVariableStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ضبط_مونيتورينج_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.SetMonitoringStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ضبط_نيتورك_بروفيل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.SetNetworkProfileStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_فاس_ينوم_نوع",
+   "path": "ocpp.v21.enums.PhaseEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_فيرموار_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.FirmwareStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كانسيل_ريسيرفاتيون_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.CancelReservationStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كوست_ديمينسيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.CostDimensionEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كوست_كيند_ينوم_نوع",
+   "path": "ocpp.v21.enums.CostKindEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كوستومير_ينفورماتيون_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.CustomerInformationStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كومبونينت_كريتيريون_ينوم_نوع",
+   "path": "ocpp.v21.enums.ComponentCriterionEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كونترول_نمط_ينوم_نوع",
+   "path": "ocpp.v21.enums.ControlModeEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_كونيكتور_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.ConnectorStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_لوكاتيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.LocationEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_موبيليتي_نيدس_نمط_ينوم_نوع",
+   "path": "ocpp.v21.enums.MobilityNeedsModeEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_موتابيليتي_ينوم_نوع",
+   "path": "ocpp.v21.enums.MutabilityEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_مونيتور_ينوم_نوع",
+   "path": "ocpp.v21.enums.MonitorEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_مونيتورينج_أساس_ينوم_نوع",
+   "path": "ocpp.v21.enums.MonitoringBaseEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_مونيتورينج_كريتيريون_ينوم_نوع",
+   "path": "ocpp.v21.enums.MonitoringCriterionEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ميساج_بريوريتي_ينوم_نوع",
+   "path": "ocpp.v21.enums.MessagePriorityEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ميساج_تريجير_ينوم_نوع",
+   "path": "ocpp.v21.enums.MessageTriggerEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ميساج_حالة_ينوم_نوع",
+   "path": "ocpp.v21.enums.MessageStateEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ميساج_فورمات_ينوم_نوع",
+   "path": "ocpp.v21.enums.MessageFormatEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ميسوراند_ينوم_نوع",
+   "path": "ocpp.v21.enums.MeasurandEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_نوتيفي_EV_تشارجينج_نيدس_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.NotifyEVChargingNeedsStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_نوتيفي_الويد_ينيرجي_ترانسفير_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.NotifyAllowedEnergyTransferStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_هاش_الجوريثم_ينوم_نوع",
+   "path": "ocpp.v21.enums.HashAlgorithmEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_وبلود_سجل_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.UploadLogStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_وبيراتيون_نمط_ينوم_نوع",
+   "path": "ocpp.v21.enums.OperationModeEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_وبيراتيونال_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.OperationalStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ونبوبليش_فيرموار_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.UnpublishFirmwareStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ونلوك_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.UnlockStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_يسلاندينج_ديتيكتيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.IslandingDetectionEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_يسو_15118_EV_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.Iso15118EVCertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_يفس_كيند_ينوم_نوع",
+   "path": "ocpp.v21.enums.EvseKindEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_يفينت_تريجير_ينوم_نوع",
+   "path": "ocpp.v21.enums.EventTriggerEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_يفينت_نوتيفيكاتيون_ينوم_نوع",
+   "path": "ocpp.v21.enums.EventNotificationEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ينستال_سيرتيفيكات_ستاتوس_ينوم_نوع",
+   "path": "ocpp.v21.enums.InstallCertificateStatusEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ينستال_سيرتيفيكات_وس_ينوم_نوع",
+   "path": "ocpp.v21.enums.InstallCertificateUseEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_ينيرجي_ترانسفير_نمط_ينوم_نوع",
+   "path": "ocpp.v21.enums.EnergyTransferModeEnumType"
+  },
+  {
+   "name": "وكب_ف_21_ينومس_يوم_من_أسبوع_ينوم_نوع",
+   "path": "ocpp.v21.enums.DayOfWeekEnumType"
+  }
+ ],
+ "words_after": 546,
+ "funcs": 542,
+ "consts": 4,
+ "import_modules": [
+  "ocpp",
+  "ocpp.charge_point",
+  "ocpp.exceptions",
+  "ocpp.messages",
+  "ocpp.routing",
+  "ocpp.v16",
+  "ocpp.v16.call",
+  "ocpp.v16.call_result",
+  "ocpp.v16.datatypes",
+  "ocpp.v16.enums",
+  "ocpp.v201",
+  "ocpp.v201.call",
+  "ocpp.v201.call_result",
+  "ocpp.v201.datatypes",
+  "ocpp.v201.enums"
+ ]
+}
